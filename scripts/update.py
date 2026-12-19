@@ -187,7 +187,8 @@ def resolve_app(manifest: dict, cached: dict | None) -> dict:
 
 def build_app(manifest: dict, resolved: dict) -> dict:
     app = {k: manifest[k] for k in APP_FIELDS if k in manifest}
-    v = resolved["version"]
+    # LiveContainer reads the build from "buildNumber", not AltStore's "buildVersion".
+    v = {**resolved["version"], "buildNumber": resolved["version"]["buildVersion"]}
     # The tracked release tags are reused for each new build, so older asset
     # URLs stop working: list only the current version.
     app["versions"] = [v]
