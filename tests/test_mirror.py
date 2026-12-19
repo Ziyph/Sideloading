@@ -116,6 +116,11 @@ class AssetNameTest(unittest.TestCase):
         manifest = json.loads((ROOT / "apps" / "air.json").read_text(encoding="utf-8"))
         self.assertTrue(re.fullmatch(manifest["github"]["asset"], name))
 
+    def test_asset_name_matches_prisma_2_manifest(self):
+        name = mirror.asset_name("com.prisma-devs.prisma2-1.0.0-ios.ipa", 446)
+        manifest = json.loads((ROOT / "apps" / "prisma-2.json").read_text(encoding="utf-8"))
+        self.assertTrue(re.fullmatch(manifest["github"]["asset"], name))
+
 
 if __name__ == "__main__":
     unittest.main()
