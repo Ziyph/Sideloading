@@ -12,4 +12,4 @@ This source currently features the following software:
 
 - [Air](https://github.com/herbrine8403/Amethyst-iOS-MyRemastered) (nightly builds)
 - [Prisma](https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher)
-- [Prisma Ⅱ](https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2)
+- [Prisma Ⅱ](https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2) (nightly builds)
