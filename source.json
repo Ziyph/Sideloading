@@ -26,7 +26,8 @@
           "localizedDescription": "Build #2010 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/49099110289",
           "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2010.ipa",
           "size": 255566485,
-          "minOSVersion": "14.0"
+          "minOSVersion": "14.0",
+          "buildNumber": "2010"
         }
       ],
       "appPermissions": {
@@ -67,7 +68,8 @@
           "localizedDescription": "Build #446 from Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2, mirrored by this repo's workflow.\n\nSource: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/tree/151f522214d29173514179d1ff1075bec935e6e3\nWorkflow run: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/actions/runs/49081250118",
           "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/prisma-2-nightly/com.prisma-devs.prisma2-1.0.0-ios-r446.ipa",
           "size": 240003036,
-          "minOSVersion": "14.0"
+          "minOSVersion": "14.0",
+          "buildNumber": "446"
         }
       ],
       "appPermissions": {
