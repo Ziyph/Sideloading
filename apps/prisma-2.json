@@ -1,0 +1,15 @@
+{
+  "name": "Prisma Ⅱ",
+  "bundleIdentifier": "com.prisma-devs.prisma2",
+  "developerName": "Gsjsjzhznsz",
+  "subtitle": "Minecraft: Java Edition launcher for iPhone and iPad.",
+  "localizedDescription": "Prisma Ⅱ is the successor to Prisma, with a new Material Design 3 interface. It installs alongside Prisma and sends anonymous diagnostics unless you turn that off in its settings. Not available in mainland China.",
+  "iconURL": "https://raw.githubusercontent.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+  "tintColor": "#90C860",
+  "category": "games",
+  "channel": "stable",
+  "github": {
+    "repo": "Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2",
+    "asset": "com\\.prisma-devs\\.prisma2-ios\\.ipa"
+  }
+}
