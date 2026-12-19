@@ -1,4 +1,57 @@
 {
+  "stable/com.air-devs.air": {
+    "fingerprint": "906477941:2026-12-19T15:16:24Z:255566485",
+    "version": {
+      "version": "6.0.0",
+      "buildVersion": "2010",
+      "marketingVersion": "Air nightly #2010 (76baae8)",
+      "date": "2026-12-19T15:16:25Z",
+      "localizedDescription": "Build #2010 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/49099110289",
+      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2010.ipa",
+      "size": 255566485,
+      "minOSVersion": "14.0"
+    },
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.private.memorystatus",
+        "com.apple.private.security.container-required",
+        "get-task-allow",
+        "jb.pmap_cs.custom_trust"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Air uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+        "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
+      }
+    }
+  },
+  "stable/com.prisma-devs.prisma2": {
+    "fingerprint": "906479568:2026-12-19T15:16:56Z:240003036",
+    "version": {
+      "version": "1.0.0",
+      "buildVersion": "446",
+      "marketingVersion": "Prisma Ⅱ nightly #446 (151f522)",
+      "date": "2026-12-19T15:16:57Z",
+      "localizedDescription": "Build #446 from Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2, mirrored by this repo's workflow.\n\nSource: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/tree/151f522214d29173514179d1ff1075bec935e6e3\nWorkflow run: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/actions/runs/49081250118",
+      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/prisma-2-nightly/com.prisma-devs.prisma2-1.0.0-ios-r446.ipa",
+      "size": 240003036,
+      "minOSVersion": "14.0"
+    },
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.private.memorystatus",
+        "com.apple.private.security.container-required",
+        "get-task-allow",
+        "jb.pmap_cs.custom_trust"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Prisma uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+        "NSMicrophoneUsageDescription": "Prisma uses the microphone to enable support for voice chat mods.",
+        "NSPhotoLibraryAddUsageDescription": "Prisma uses the photo library add-only access to save Bing daily wallpapers and the donate QR image you choose to save."
+      }
+    }
+  },
   "stable/com.prisma-devs.prisma": {
     "fingerprint": "660158611:2026-10-20T18:42:22Z:235571896",
     "version": {

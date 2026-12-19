@@ -9,6 +9,87 @@
   "sourceURL": "https://raw.githubusercontent.com/Ziyph/Sideloading/main/source.json",
   "apps": [
     {
+      "name": "Air",
+      "bundleIdentifier": "com.air-devs.air",
+      "developerName": "herbrine8403",
+      "subtitle": "Minecraft: Java Edition launcher for iPhone and iPad.",
+      "localizedDescription": "Air is a remake of Amethyst with a redesigned interface, built-in mod management and Modrinth and CurseForge downloads. These are nightly development builds, so expect bugs.",
+      "iconURL": "https://raw.githubusercontent.com/herbrine8403/Amethyst-iOS-MyRemastered/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "tintColor": "#4070D0",
+      "category": "games",
+      "versions": [
+        {
+          "version": "6.0.0",
+          "buildVersion": "2010",
+          "marketingVersion": "Air nightly #2010 (76baae8)",
+          "date": "2026-12-19T15:16:25Z",
+          "localizedDescription": "Build #2010 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/49099110289",
+          "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2010.ipa",
+          "size": 255566485,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.memorystatus",
+          "com.apple.private.security.container-required",
+          "get-task-allow",
+          "jb.pmap_cs.custom_trust"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Air uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+          "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
+        }
+      },
+      "version": "6.0.0",
+      "versionDate": "2026-12-19T15:16:25Z",
+      "versionDescription": "Build #2010 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/49099110289",
+      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2010.ipa",
+      "size": 255566485
+    },
+    {
+      "name": "Prisma Ⅱ",
+      "bundleIdentifier": "com.prisma-devs.prisma2",
+      "developerName": "Gsjsjzhznsz",
+      "subtitle": "Minecraft: Java Edition launcher for iPhone and iPad.",
+      "localizedDescription": "Prisma Ⅱ is the successor to Prisma, with a new Material Design 3 interface. It installs alongside Prisma and sends anonymous diagnostics unless you turn that off in its settings. These are nightly development builds, so expect bugs. Not available in mainland China.",
+      "iconURL": "https://raw.githubusercontent.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "tintColor": "#90C860",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "446",
+          "marketingVersion": "Prisma Ⅱ nightly #446 (151f522)",
+          "date": "2026-12-19T15:16:57Z",
+          "localizedDescription": "Build #446 from Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2, mirrored by this repo's workflow.\n\nSource: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/tree/151f522214d29173514179d1ff1075bec935e6e3\nWorkflow run: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/actions/runs/49081250118",
+          "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/prisma-2-nightly/com.prisma-devs.prisma2-1.0.0-ios-r446.ipa",
+          "size": 240003036,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.private.memorystatus",
+          "com.apple.private.security.container-required",
+          "get-task-allow",
+          "jb.pmap_cs.custom_trust"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Prisma uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+          "NSMicrophoneUsageDescription": "Prisma uses the microphone to enable support for voice chat mods.",
+          "NSPhotoLibraryAddUsageDescription": "Prisma uses the photo library add-only access to save Bing daily wallpapers and the donate QR image you choose to save."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-19T15:16:57Z",
+      "versionDescription": "Build #446 from Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2, mirrored by this repo's workflow.\n\nSource: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/tree/151f522214d29173514179d1ff1075bec935e6e3\nWorkflow run: https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher2/actions/runs/49081250118",
+      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/prisma-2-nightly/com.prisma-devs.prisma2-1.0.0-ios-r446.ipa",
+      "size": 240003036
+    },
+    {
       "name": "Prisma",
       "bundleIdentifier": "com.prisma-devs.prisma",
       "developerName": "Gsjsjzhznsz",
