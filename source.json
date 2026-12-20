@@ -20,14 +20,14 @@
       "versions": [
         {
           "version": "6.0.0",
-          "buildVersion": "2010",
-          "marketingVersion": "Air nightly #2010 (76baae8)",
-          "date": "2026-12-19T15:16:25Z",
-          "localizedDescription": "Build #2010 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/49099110289",
-          "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2010.ipa",
-          "size": 255566485,
+          "buildVersion": "2017",
+          "marketingVersion": "Air nightly #2017 (b977e62)",
+          "date": "2026-12-20T11:25:06Z",
+          "localizedDescription": "Build #2017 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/b977e62b5cbecbe324296bc7db842fa30be8d1a3\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50574547866",
+          "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2017.ipa",
+          "size": 238647594,
           "minOSVersion": "14.0",
-          "buildNumber": "2010"
+          "buildNumber": "2017"
         }
       ],
       "appPermissions": {
@@ -45,10 +45,10 @@
         }
       },
       "version": "6.0.0",
-      "versionDate": "2026-12-19T15:16:25Z",
-      "versionDescription": "Build #2010 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/49099110289",
-      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2010.ipa",
-      "size": 255566485
+      "versionDate": "2026-12-20T11:25:06Z",
+      "versionDescription": "Build #2017 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/b977e62b5cbecbe324296bc7db842fa30be8d1a3\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50574547866",
+      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2017.ipa",
+      "size": 238647594
     },
     {
       "name": "Prisma Ⅱ",
