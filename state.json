@@ -1,14 +1,14 @@
 {
   "stable/com.air-devs.air": {
-    "fingerprint": "910338532:2026-12-20T11:25:05Z:238647594",
+    "fingerprint": "911543391:2026-12-20T16:33:07Z:238648196",
     "version": {
       "version": "6.0.0",
-      "buildVersion": "2017",
-      "marketingVersion": "Air nightly #2017 (b977e62)",
-      "date": "2026-12-20T11:25:06Z",
-      "localizedDescription": "Build #2017 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/b977e62b5cbecbe324296bc7db842fa30be8d1a3\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50574547866",
-      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2017.ipa",
-      "size": 238647594,
+      "buildVersion": "2021",
+      "marketingVersion": "Air nightly #2021 (c55916e)",
+      "date": "2026-12-20T16:33:08Z",
+      "localizedDescription": "Build #2021 from herbrine8403/Amethyst-iOS-MyRemastered, mirrored by this repo's workflow.\n\nSource: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/tree/c55916e8bffff2ff6c04ebb863c6685b9f366813\nWorkflow run: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50627302547",
+      "downloadURL": "https://github.com/Ziyph/Sideloading/releases/download/air-nightly/com.air-devs.air-6.0.0-ios-r2021.ipa",
+      "size": 238648196,
       "minOSVersion": "14.0"
     },
     "appPermissions": {
